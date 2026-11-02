@@ -1,0 +1,30 @@
+{
+  "input_rows": 8,
+  "duplicates_skipped": 1,
+  "duplicates": [
+    {
+      "company_name": "Oakmere Accountants",
+      "duplicate_of": "Oakmere Accountants Ltd"
+    }
+  ],
+  "by_status": {
+    "blocked_by_robots": 1,
+    "ok": 5,
+    "skipped": 1
+  },
+  "leads": 7,
+  "facts_verified": 48,
+  "facts_rejected": 0,
+  "fetch": {
+    "network": 16,
+    "cache": 0,
+    "robots_blocked": 1,
+    "errors": 3
+  },
+  "tokens": {
+    "input_tokens": 6239,
+    "output_tokens": 4803
+  },
+  "extractor": "claude-sonnet-5-5",
+  "seconds": 38.9
+}

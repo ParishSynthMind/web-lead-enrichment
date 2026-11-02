@@ -1,0 +1,4 @@
+company_name_input,website,site_key,fit_score,fit_tier,fit_reasons,company_name,email,phone,contact_person,address,location,industry,services,description,founded_year,employee_count,facts_verified,facts_rejected,pages_fetched,status,notes
+Books to Scrape,https://books.toscrape.com/,books.toscrape.com/,0,C,,Books to Scrape,,,,,,,,This is a demo website for web scraping purposes.,,,2,0,1,ok,
+Quotes to Scrape,https://quotes.toscrape.com/,quotes.toscrape.com/,0,C,,Quotes to Scrape,,,,,,,,,,,1,0,1,ok,
+Scraping Sandbox,https://toscrape.com/,toscrape.com/,0,C,,Scraping Sandbox,,,,,,,,It's a safe place for beginners learning web scraping and for developers validating their scraping technologies as well.,,,2,0,1,ok,

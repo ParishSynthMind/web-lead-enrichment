@@ -1,0 +1,23 @@
+{
+  "input_rows": 3,
+  "duplicates_skipped": 0,
+  "duplicates": [],
+  "by_status": {
+    "ok": 3
+  },
+  "leads": 3,
+  "facts_verified": 5,
+  "facts_rejected": 0,
+  "fetch": {
+    "network": 0,
+    "cache": 3,
+    "robots_blocked": 0,
+    "errors": 0
+  },
+  "tokens": {
+    "input_tokens": 4493,
+    "output_tokens": 438
+  },
+  "extractor": "claude-sonnet-5-5",
+  "seconds": 5.2
+}

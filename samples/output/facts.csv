@@ -1,0 +1,49 @@
+company_name_input,field,value,confidence,source_url,source_snippet
+Harbour Lane Dental,company_name,Harbour Lane Dental,high,http://127.0.0.1:8830/companies/harbour-lane-dental/,"Harbour Lane Dental is an independent family dental practice in Northfield, Bristol"
+Harbour Lane Dental,description,"Harbour Lane Dental is an independent family dental practice in Northfield, Bristol, offering check-ups, hygiene, Invisalign and emergency appointments.",high,http://127.0.0.1:8830/companies/harbour-lane-dental/,"Harbour Lane Dental is an independent family dental practice in Northfield, Bristol, offering check-ups, hygiene, Invisalign and emergency appointments."
+Harbour Lane Dental,industry,dental practice,high,http://127.0.0.1:8830/companies/harbour-lane-dental/,"independent family dental practice in Northfield, Bristol"
+Harbour Lane Dental,services,"check-ups, hygiene, Invisalign and emergency appointments",high,http://127.0.0.1:8830/companies/harbour-lane-dental/,"offering check-ups, hygiene, Invisalign and emergency appointments."
+Harbour Lane Dental,location,"Northfield, Bristol",high,http://127.0.0.1:8830/companies/harbour-lane-dental/,"independent family dental practice in Northfield, Bristol"
+Harbour Lane Dental,address,"12 Harbour Lane, Northfield, Bristol BS3 4QT",high,http://127.0.0.1:8830/companies/harbour-lane-dental/contact.html,"Address: 12 Harbour Lane, Northfield, Bristol BS3 4QT"
+Harbour Lane Dental,email,hello@harbourlane-dental.example,high,http://127.0.0.1:8830/companies/harbour-lane-dental/contact.html,hello@harbourlane-dental.example
+Harbour Lane Dental,phone,0117 946 0123,high,http://127.0.0.1:8830/companies/harbour-lane-dental/contact.html,Call reception on 0117 946 0123
+Harbour Lane Dental,contact_person,Tom Reeves,medium,http://127.0.0.1:8830/companies/harbour-lane-dental/about.html,Practice manager: Tom Reeves.
+Harbour Lane Dental,founded_year,2009,high,http://127.0.0.1:8830/companies/harbour-lane-dental/about.html,Founded in 2009 by Dr Amelia Hart
+Harbour Lane Dental,employee_count,14,high,http://127.0.0.1:8830/companies/harbour-lane-dental/about.html,"the practice now has a team of 14, including four dentists and two hygienists."
+Oakmere Accountants Ltd,company_name,Oakmere Accountants,high,http://127.0.0.1:8830/companies/oakmere-accountants/,Oakmere Accountants | Chartered accountants for small businesses
+Oakmere Accountants Ltd,description,"Chartered accountants for small and medium-sized businesses in Bath and Bristol: bookkeeping, payroll, VAT returns, year-end accounts and Making Tax Digital support.",high,http://127.0.0.1:8830/companies/oakmere-accountants/,"Chartered accountants for small and medium-sized businesses in Bath and Bristol: bookkeeping, payroll, VAT returns, year-end accounts and Making Tax Digital support."
+Oakmere Accountants Ltd,industry,Chartered accountants,high,http://127.0.0.1:8830/companies/oakmere-accountants/,Chartered accountants for small and medium-sized businesses in Bath and Bristol
+Oakmere Accountants Ltd,services,"bookkeeping, payroll, VAT returns, year-end accounts and Making Tax Digital support",high,http://127.0.0.1:8830/companies/oakmere-accountants/,"bookkeeping, payroll, VAT returns, year-end accounts and Making Tax Digital support."
+Oakmere Accountants Ltd,location,Bath and Bristol,medium,http://127.0.0.1:8830/companies/oakmere-accountants/,small and medium-sized businesses in Bath and Bristol
+Oakmere Accountants Ltd,address,"8 Queen Square, Bath BA1 2HN",high,http://127.0.0.1:8830/companies/oakmere-accountants/contact.html,"Bath office: 8 Queen Square, Bath BA1 2HN"
+Oakmere Accountants Ltd,email,enquiries@oakmere-accounts.example,high,http://127.0.0.1:8830/companies/oakmere-accountants/contact.html,enquiries@oakmere-accounts.example
+Oakmere Accountants Ltd,phone,01225 960 456,high,http://127.0.0.1:8830/companies/oakmere-accountants/contact.html,Phone: 01225 960 456
+Oakmere Accountants Ltd,contact_person,James Okafor,medium,http://127.0.0.1:8830/companies/oakmere-accountants/about.html,Partners: James Okafor ACA and Hannah Lowe FCCA.
+Oakmere Accountants Ltd,contact_person,Hannah Lowe,medium,http://127.0.0.1:8830/companies/oakmere-accountants/about.html,Partners: James Okafor ACA and Hannah Lowe FCCA.
+Oakmere Accountants Ltd,founded_year,2015,high,http://127.0.0.1:8830/companies/oakmere-accountants/about.html,Oakmere was set up in 2015 and has 22 staff across two offices.
+Oakmere Accountants Ltd,employee_count,22,high,http://127.0.0.1:8830/companies/oakmere-accountants/about.html,Oakmere was set up in 2015 and has 22 staff across two offices.
+Lantern Yoga Studio,company_name,Lantern Yoga Studio,high,http://127.0.0.1:8830/companies/lantern-yoga/,Lantern Yoga Studio
+Lantern Yoga Studio,description,"A small yoga and pilates studio in Clifton offering beginner courses, hot yoga and corporate wellbeing sessions for local offices.",high,http://127.0.0.1:8830/companies/lantern-yoga/,"A small yoga and pilates studio in Clifton offering beginner courses, hot yoga and corporate wellbeing sessions for local offices."
+Lantern Yoga Studio,services,beginner courses,high,http://127.0.0.1:8830/companies/lantern-yoga/,"offering beginner courses, hot yoga and corporate wellbeing sessions for local offices"
+Lantern Yoga Studio,services,hot yoga,high,http://127.0.0.1:8830/companies/lantern-yoga/,"offering beginner courses, hot yoga and corporate wellbeing sessions for local offices"
+Lantern Yoga Studio,services,corporate wellbeing sessions,high,http://127.0.0.1:8830/companies/lantern-yoga/,"offering beginner courses, hot yoga and corporate wellbeing sessions for local offices"
+Lantern Yoga Studio,industry,yoga and pilates studio,medium,http://127.0.0.1:8830/companies/lantern-yoga/,A small yoga and pilates studio in Clifton
+Lantern Yoga Studio,location,Clifton,high,http://127.0.0.1:8830/companies/lantern-yoga/,A small yoga and pilates studio in Clifton
+Lantern Yoga Studio,email,namaste@lantern-yoga.example,high,http://127.0.0.1:8830/companies/lantern-yoga/contact.html,Email us at namaste@lantern-yoga.example and we will reply within a day.
+Lantern Yoga Studio,address,"3 Princess Victoria Street, Clifton, Bristol BS8 4BX",high,http://127.0.0.1:8830/companies/lantern-yoga/contact.html,"Studio: 3 Princess Victoria Street, Clifton, Bristol BS8 4BX"
+Kestrel Logistics,company_name,Kestrel Logistics,high,http://127.0.0.1:8830/companies/kestrel-logistics/,Kestrel Logistics runs same-day and next-day pallet freight for manufacturers across the South West of England.
+Kestrel Logistics,description,Kestrel Logistics runs same-day and next-day pallet freight for manufacturers across the South West of England.,high,http://127.0.0.1:8830/companies/kestrel-logistics/,Kestrel Logistics runs same-day and next-day pallet freight for manufacturers across the South West of England.
+Kestrel Logistics,services,same-day and next-day pallet freight,high,http://127.0.0.1:8830/companies/kestrel-logistics/,runs same-day and next-day pallet freight for manufacturers across the South West of England.
+Kestrel Logistics,location,Avonmouth,medium,http://127.0.0.1:8830/companies/kestrel-logistics/,Our fleet of 38 vehicles operates from a depot in Avonmouth.
+Kestrel Logistics,address,"Unit 4, Severn Road Trading Estate, Avonmouth, Bristol BS11 9YT",high,http://127.0.0.1:8830/companies/kestrel-logistics/contact.html,"Unit 4, Severn Road Trading Estate, Avonmouth, Bristol BS11 9YT"
+Kestrel Logistics,email,bookings@kestrel-logistics.example,high,http://127.0.0.1:8830/companies/kestrel-logistics/contact.html,Bookings: bookings@kestrel-logistics.example
+Kestrel Logistics,phone,0117 496 0789,high,http://127.0.0.1:8830/companies/kestrel-logistics/contact.html,Telephone: 0117 496 0789
+Kestrel Logistics,contact_person,Priya Natarajan,medium,http://127.0.0.1:8830/companies/kestrel-logistics/about.html,Managing director: Priya Natarajan.
+Kestrel Logistics,founded_year,1998,high,http://127.0.0.1:8830/companies/kestrel-logistics/about.html,"Established in 1998, Kestrel Logistics employs around 120 people."
+Kestrel Logistics,employee_count,around 120,medium,http://127.0.0.1:8830/companies/kestrel-logistics/about.html,Kestrel Logistics employs around 120 people.
+Greywater Plumbing,company_name,Greywater Plumbing and Heating,high,http://127.0.0.1:8830/companies/greywater-plumbing/,Greywater Plumbing and Heating
+Greywater Plumbing,description,Gas Safe registered plumbing and heating engineers.,high,http://127.0.0.1:8830/companies/greywater-plumbing/,Gas Safe registered plumbing and heating engineers.
+Greywater Plumbing,services,"Boiler installs, servicing and emergency call-outs",high,http://127.0.0.1:8830/companies/greywater-plumbing/,"Boiler installs, servicing and emergency call-outs across North Somerset."
+Greywater Plumbing,location,North Somerset,medium,http://127.0.0.1:8830/companies/greywater-plumbing/,"Boiler installs, servicing and emergency call-outs across North Somerset."
+Greywater Plumbing,phone,01275 940 321,high,http://127.0.0.1:8830/companies/greywater-plumbing/,Call 24/7 on 01275 940 321.
+Greywater Plumbing,industry,plumbing and heating,medium,http://127.0.0.1:8830/companies/greywater-plumbing/,Gas Safe registered plumbing and heating engineers.

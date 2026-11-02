@@ -1,0 +1,27 @@
+{
+  "_comment": "Example profile: an agency selling booking and accounting automation to small local service businesses in the Bristol and Bath area.",
+  "keywords": {
+    "dental": 25,
+    "dentist": 25,
+    "clinic": 20,
+    "practice": 10,
+    "accountants": 25,
+    "bookkeeping": 15,
+    "appointments": 10,
+    "studio": 10,
+    "courses": 5,
+    "franchise": -20
+  },
+  "locations": {
+    "bristol": 15,
+    "bath": 15,
+    "somerset": 10
+  },
+  "has_field": {
+    "email": 15,
+    "phone": 5,
+    "contact_person": 10
+  },
+  "employees": {"min": 5, "max": 60, "points": 15, "outside_points": -10},
+  "tiers": {"A": 60, "B": 35}
+}
